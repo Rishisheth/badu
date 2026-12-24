@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <title>Badu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="stage">
+      <canvas id="game" width="960" height="576"></canvas>
+
+      <header id="hud" class="hidden">
+        <span class="hud-cups hud-him">
+          <span id="hud-name0"></span> <b id="hud-cups0">0/3</b>
+        </span>
+        <span class="hud-mid">
+          <b id="hud-level"></b>
+          <span id="hud-time">0:00</span>
+        </span>
+        <span class="hud-cups hud-her">
+          <span id="hud-name1"></span> <b id="hud-cups1">0/3</b>
+        </span>
+      </header>
+
+      <section id="card" class="hidden">
+        <p id="card-step"></p>
+        <h2 id="card-title"></h2>
+        <p id="card-sub"></p>
+        <p id="card-hint"></p>
+      </section>
+
+      <section id="menu" class="screen">
+        <h1>Badu</h1>
+        <p class="tagline">A two-player date night across New York</p>
+        <div class="cast">
+          <label class="person him">
+            <canvas id="portrait0" width="48" height="60"></canvas>
+            <input id="name0" maxlength="12" placeholder="His name" />
+            <span>runs on espresso</span>
+          </label>
+          <span class="amp">&amp;</span>
+          <label class="person her">
+            <canvas id="portrait1" width="48" height="60"></canvas>
+            <input id="name1" maxlength="12" placeholder="Her name" />
+            <span>runs on matcha</span>
+          </label>
+        </div>
+        <div class="actions">
+          <button id="btn-online" class="primary">Invite by link</button>
+          <button id="btn-local">Same keyboard</button>
+        </div>
+        <p class="small">
+          Start at
+          <select id="start-level"></select>
+        </p>
+        <p class="small">
+          Same keyboard: Rishi uses the arrow keys, Avni uses A / D / W.
+          Online: arrows or A / D, jump with up, W or space. R restarts, M
+          mutes.
+        </p>
+      </section>
+
+      <section id="lobby" class="screen hidden">
+        <h2 id="lobby-title">Invite by link</h2>
+        <div id="lobby-host">
+          <p>Send this link. The game starts when it is opened.</p>
+          <div class="linkrow">
+            <input id="lobby-link" readonly />
+            <button id="btn-copy" class="primary">Copy</button>
+          </div>
+          <p>You play as</p>
+          <div class="actions">
+            <button id="btn-as0" class="pick"></button>
+            <button id="btn-as1" class="pick"></button>
+          </div>
+        </div>
+        <p id="lobby-status" class="status"></p>
+        <button id="btn-back">Back</button>
+      </section>
+
+      <section id="win" class="screen hidden">
+        <p class="kicker">Stop complete</p>
+        <h2 id="win-title"></h2>
+        <p id="win-stats"></p>
+        <div class="actions">
+          <button id="btn-next" class="primary"></button>
+          <button id="btn-replay">Play it again</button>
+        </div>
+      </section>
+
+      <section id="finale" class="screen hidden">
+        <p class="hearts">&#9829; &#9829; &#9829;</p>
+        <h2>Table for two</h2>
+        <div class="cast">
+          <canvas id="finale0" width="48" height="60"></canvas>
+          <span class="amp">&#9829;</span>
+          <canvas id="finale1" width="48" height="60"></canvas>
+        </div>
+        <p id="finale-text"></p>
+        <button id="btn-again" class="primary">Another round</button>
+      </section>
+
+      <section id="notice" class="screen hidden">
+        <h2 id="notice-text"></h2>
+        <button id="btn-notice" class="primary">Back to menu</button>
+      </section>
+
+      <button id="btn-mute" title="Sound on or off (M)">&#9834;</button>
+
+      <section id="rotate">
+        <h2>Turn your phone sideways</h2>
+      </section>
+
+      <nav id="touch" class="hidden">
+        <button data-key="ArrowLeft">&#9664;</button>
+        <button data-key="ArrowRight">&#9654;</button>
+        <button data-key="Space" class="jump">Jump</button>
+      </nav>
+    </main>
+
+    <script src="https://unpkg.com/mqtt@5.10.1/dist/mqtt.min.js"></script>
+    <script src="src/sim.js"></script>
+    <script src="src/render.js"></script>
+    <script src="src/input.js"></script>
+    <script src="src/net.js"></script>
+    <script src="src/audio.js"></script>
+    <script src="src/ui.js"></script>
+    <script src="src/game.js"></script>
+  </body>
+</html>

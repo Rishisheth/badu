@@ -1,0 +1,178 @@
+{
+  "solutions": [
+    [
+      ["jump", 1, 6.5, 10],
+      ["walk", 1, 24],
+      ["jump", 1, 25.6, 27.9],
+      ["jump", 1, 27.5, 24.5],
+      ["walk", 1, 2.5],
+      ["jump", 0, 12.5, 16],
+      ["walk", 0, 24],
+      ["jump", 0, 25.6, 27.9],
+      ["jump", 0, 27.5, 24.5],
+      ["walk", 0, 7.5],
+      ["up", 0, 9],
+      ["walk", 1, 5],
+      ["walk", 0, 2.5],
+      ["down", 0, 13],
+      ["walk", 1, 6.5],
+      ["up", 0, 9],
+      ["walk", 0, 10.5],
+      ["jump", 0, 17.5, 21],
+      ["walk", 0, 23],
+      ["jump", 1, 11.5, 15],
+      ["walk", 1, 26]
+    ],
+    [
+      ["walk", 0, 9.5],
+      ["up", 0, 5],
+      ["walk", 0, 28],
+      ["wait", 40],
+      ["walk", 0, 20],
+      ["wait", 40],
+      ["jump", 0, 13.3, 10.4],
+      ["walk", 1, 28],
+      ["wait", 40],
+      ["walk", 1, 20],
+      ["wait", 40],
+      ["walk", 1, 26.5],
+      ["wait", 40],
+      ["jump", 1, 10.3, 6.5],
+      ["walk", 1, 2.5],
+      ["down", 1, 17],
+      ["walk", 0, 9.5],
+      ["up", 1, 13],
+      ["walk", 1, 4.8],
+      ["walk", 0, 7.0]
+    ],
+    [
+      ["jump", 1, 8.7, 12],
+      ["walk", 1, 27.5],
+      ["down", 0, 17],
+      ["jump", 0, 8.7, 12],
+      ["walk", 0, 14.5],
+      ["up", 0, 13],
+      ["walk", 1, 24.6],
+      ["walk", 0, 27.5],
+      ["down", 0, 17],
+      ["walk", 1, 23.5],
+      ["up", 0, 13],
+      ["walk", 0, 12],
+      ["jump", 1, 21.6, 21.0],
+      ["walk", 0, 6.3],
+      ["left", 1, 10],
+      ["walk", 1, 9.0],
+      ["jump", 0, 4.6, 2.5],
+      ["up", 2, 7],
+      ["walk", 0, 6.5],
+      ["down", 2, 13],
+      ["walk", 1, 2.5],
+      ["walk", 0, 5.0],
+      ["up", 2, 7],
+      ["walk", 1, 8.3],
+      ["jump", 1, 13.5, 17],
+      ["jump", 1, 18.5, 22],
+      ["walk", 1, 26.2],
+      ["jump", 0, 8.5, 12],
+      ["jump", 0, 13.5, 17],
+      ["walk", 0, 23.6]
+    ],
+    [
+      ["jump", 0, 8.6, 12.5],
+      ["up", 1, 13],
+      ["walk", 1, 25.6],
+      ["jump", 0, 11.4, 8],
+      ["walk", 0, 2.5],
+      ["down", 0, 17],
+      ["jump", 1, 25.3, 21.5],
+      ["up", 0, 13],
+      ["jump", 0, 4.4, 8.5],
+      ["jump", 0, 8.0, 10],
+      ["jump", 0, 10.2, 12.0],
+      ["jump", 1, 22.0, 20],
+      ["jump", 1, 19.8, 18.0],
+      ["up", 2, 5],
+      ["walk", 0, 13.7],
+      ["walk", 1, 16.3]
+    ]
+  ],
+  "blocked": [
+    {
+      "name": "matcha kills him (level 1 floor)",
+      "level": 0,
+      "script": [["walk", 0, 16]]
+    },
+    {
+      "name": "espresso kills her (level 1 floor)",
+      "level": 0,
+      "script": [["walk", 1, 10]]
+    },
+    {
+      "name": "third rail kills him (level 3 floor)",
+      "level": 2,
+      "script": [["walk", 0, 12]]
+    },
+    {
+      "name": "third rail kills her (level 3 floor)",
+      "level": 2,
+      "script": [["walk", 1, 12]]
+    },
+    {
+      "name": "level 2: nobody jumps the bridge gap without the lever",
+      "level": 1,
+      "script": [
+        ["place", 1, 8.5],
+        ["jump", 1, 10.6, 19]
+      ]
+    },
+    {
+      "name": "level 2: she cannot jump the wide espresso pool",
+      "level": 1,
+      "script": [
+        ["walk", 0, 9.5],
+        ["up", 0, 5],
+        ["walk", 1, 28],
+        ["wait", 40],
+        ["walk", 1, 20],
+        ["wait", 40],
+        ["jump", 1, 18.02, 12.5]
+      ]
+    },
+    {
+      "name": "level 2: he cannot jump the wide matcha pool",
+      "level": 1,
+      "script": [
+        ["walk", 0, 9.5],
+        ["up", 0, 5],
+        ["walk", 0, 28],
+        ["wait", 40],
+        ["walk", 0, 20],
+        ["wait", 40],
+        ["walk", 0, 26.5],
+        ["wait", 40],
+        ["jump", 0, 18.02, 12.5]
+      ]
+    },
+    {
+      "name": "level 3: she cannot jump the wide espresso pool",
+      "level": 2,
+      "prefix": 11,
+      "script": [["jump", 1, 19.02, 11]]
+    }
+  ],
+  "allowed": [
+    {
+      "name": "he walks safely through espresso (level 1 floor)",
+      "level": 0,
+      "script": [["walk", 0, 10]]
+    },
+    {
+      "name": "she walks safely through matcha (level 1 floor)",
+      "level": 0,
+      "script": [
+        ["jump", 1, 6.5, 10],
+        ["walk", 1, 16]
+      ]
+    }
+  ]
+}
